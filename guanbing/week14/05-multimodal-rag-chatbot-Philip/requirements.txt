@@ -1,0 +1,18 @@
+# ===== 核心依赖（G0~G4 均需要）=====
+confluent-kafka>=2.5.0
+SQLAlchemy>=2.0.30
+python-dotenv>=1.0.1
+openai>=1.40.0
+pymilvus[milvus_lite]>=2.5.0
+streamlit>=1.42.0
+Pillow>=10.2.0
+
+# ===== G4（跨模态检索）可选依赖：本地 CLIP 编码 =====
+# 需要本地跑 CLIP 时才安装（torch 较重；只走文本检索可先不装）
+# sentence-transformers>=3.0.0
+
+# ===== 文档解析（MinerU 4.x，重依赖，建议单独安装）=====
+# Mac(arm64) 装 base 即自动带上 torch；随后下载 basic 模型：
+#   uv pip install -U mineru
+#   mineru-models-download --tier basic --source modelscope
+# 调用方式（子命令式，无需守护进程）：mineru-kit parse <pdf> -o <out> --tier basic -f zip
