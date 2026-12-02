@@ -1,0 +1,7 @@
+# Aletheia 依赖（作业1 · openai-agents 版）
+agents
+openai
+pydantic
+python-dotenv
+streamlit
+pytest
