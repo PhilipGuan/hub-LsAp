@@ -1,0 +1,12 @@
+# Aletheia 依赖（作业2 · LangGraph 版）
+# 编排框架：langgraph + langchain（替换 V1 的 openai-agents）
+langgraph>=1.2,<2.0
+langchain-core>=0.3,<0.4
+langchain-openai>=0.2,<0.3
+# 其余与 V1 一致
+openai>=1.0,<2.0
+pydantic>=2.0,<3.0
+python-dotenv>=1.0
+streamlit>=1.30
+pytest>=8.0
+pytest-asyncio>=0.24
